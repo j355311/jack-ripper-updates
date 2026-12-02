@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.2.apk",
-  "sha256": "97f0d96b209be0d62a6375fe1b89e8aa9f843230c4d86d76fc47e2388d269236",
-  "notes": "Desktop fist icon, matching monochrome colors, and in-app updates."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.3.apk",
+  "sha256": "1deb8862ee43bca1ad4031f85f5c15dbf054b56a9fb5e01403fadba340287057",
+  "notes": "Offline-first name and album additions, Couple category, and automatic PC1 shared-folder sync."
 }
