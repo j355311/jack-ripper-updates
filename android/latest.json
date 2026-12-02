@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.4.apk",
-  "sha256": "28364bfa26a4de7aeba94762a724ad8cd090b675e86dc5adef3f577519795b3d",
-  "notes": "Fixes stale UI after app updates. Offline name and album capture, Couple category, and automatic PC1 shared-folder sync."
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.5.apk",
+  "sha256": "d3d4e779588c8130ebbd1d3fcfb3e0357632d3e5040f12d8d77a9a0f2480379b",
+  "notes": "Uses a dedicated PC1 inbox share so sync works when N: is offline. Offline names and album links remain queued until delivered."
 }
