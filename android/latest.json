@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.6.apk",
-  "sha256": "5113ed74933d47fb91377d19853789e53466e3c3d09188fa9d169fe299067616",
-  "notes": "Defaults to PC1 Media N inbox. Offline names and links retry; Jack Ripper imports them automatically while open or at launch."
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.7.apk",
+  "sha256": "15e07e1acef358a99f1718a22235e2c6babb213d8c0555501588b8d5e9d044a0",
+  "notes": "Adds one-tap app updates and resumes automatically after install permission is granted. Keeps existing phone data and the Jack Ripper fist icon."
 }
