@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.8.apk",
-  "sha256": "b595a0128435971c5305b57b206b432642dabc3eba4162539eabb43d4309b539",
-  "notes": "Adds the Jack Ripper launcher icon on Android 7 and older while keeping the adaptive icon on newer Android. Keeps the one-tap update flow."
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.9.apk",
+  "sha256": "11201f1b482cf9ec156b639a4c5fbe2f9c2b6c474332abdaf1127d389d6faa1a",
+  "notes": "Adds the Jack Ripper icon fallback for Android 7 and fixes the one-tap updater permission flow on older Android. Improves update error reporting."
 }
