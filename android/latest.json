@@ -1,7 +1,7 @@
 {
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.5.apk",
-  "sha256": "d3d4e779588c8130ebbd1d3fcfb3e0357632d3e5040f12d8d77a9a0f2480379b",
-  "notes": "Uses a dedicated PC1 inbox share so sync works when N: is offline. Offline names and album links remain queued until delivered."
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.6.apk",
+  "sha256": "5113ed74933d47fb91377d19853789e53466e3c3d09188fa9d169fe299067616",
+  "notes": "Defaults to PC1’s Media N inbox. Offline names and links retry, and Jack Ripper imports them automatically while open or at launch."
 }
