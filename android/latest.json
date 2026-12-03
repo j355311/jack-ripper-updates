@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
-  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.11.apk",
-  "sha256": "114d03078e0017d6e11cd4e994a309de80c10965a3a277b22ba1d6b88e2cd0e1",
-  "notes": "Fixes Android package update by closing the APK stream before install commit."
+  "versionCode": 13,
+  "versionName": "1.0.12",
+  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.12.apk",
+  "sha256": "ea7d578a8c90cedbc5f071afa7bb43af7565f85df667628dff809717d7cb35e3",
+  "notes": "Maintenance release for the verified one-tap update flow."
 }
