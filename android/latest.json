@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.14.apk",
-  "sha256": "e3b27ffdda1e0aa44fc052173eb7c4290ce3b5b33daa1cb51cd2769a289444dc",
-  "notes": "Updates the phone sync destination to PC1's Roaming-profile data folder and migrates the previous default automatically."
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkUrl": "https://raw.githubusercontent.com/j355311/jack-ripper-updates/main/android/JackRipperMobile-v1.0.15.apk",
+  "sha256": "35258c84f6e715704563186966219aa4df8283e1be77ca786c6530ef566c7ec0",
+  "notes": "Fixes PC1 sync reachability by using its LAN address and migrates the previous default connection automatically."
 }
